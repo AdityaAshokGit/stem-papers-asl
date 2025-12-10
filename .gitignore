@@ -1,0 +1,12 @@
+.idea\misc.xml
+.idea\stem-papers-asl.iml
+venv
+.idea/misc.xml
+.idea/stem-papers-asl.iml
+*.pyc
+BackEnd/__pycache__/BackEndModel.cpython-37.pyc
+*.pyc
+*.pyc
+BackEnd/neural_linker/DataCompaction/results/runs/Dec05_21-37-25_DESKTOP-QDFSIG0/events.out.tfevents.1670294245.DESKTOP-QDFSIG0.6608.0
+BackEnd/neural_linker/DataCompaction/results/runs/Dec05_21-37-25_DESKTOP-QDFSIG0/1670294245.809073/events.out.tfevents.1670294245.DESKTOP-QDFSIG0.6608.1
+*.pyc
